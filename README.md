@@ -32,7 +32,7 @@ Todo o conteúdo fica em `src/data/`, separado do visual:
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `src/data/site.ts` | Nome, CRM, RQE, telefone/WhatsApp, endereço, redes sociais, resumo e textos do "Sobre" |
+| `src/data/site.ts` | Nome, CRM, RQE, telefone/WhatsApp, endereço, redes sociais e o texto do "Sobre" (dois parágrafos) |
 | `src/data/areas.ts` | As 15 áreas de atuação (doenças e exames/procedimentos) |
 | `src/data/trajetoria.ts` | Formação acadêmica e atuação profissional |
 | `src/data/midia.ts` | As 17 entrevistas e reportagens (título, descrição, link, miniatura) |

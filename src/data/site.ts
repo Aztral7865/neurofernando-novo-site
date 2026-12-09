@@ -39,13 +39,11 @@ export const site = {
   },
 } as const;
 
-/** Resumo profissional (texto original do topo do site). */
-export const summary =
-  'Médico Neurologista, o Dr. Fernando Topanotti Tarabay possui uma sólida formação com pós-graduações em Neurologia Vascular, Ultrassom em Neurologia e Dor. Sua prática é dedicada ao diagnóstico e tratamento das doenças do sistema nervoso, pautada por uma abordagem humanizada e rigorosamente baseada nas mais recentes evidências científicas, visando sempre a excelência no cuidado e a melhoria da qualidade de vida de seus pacientes.';
-
-/** "Sobre mim", em primeira pessoa (texto original, três parágrafos). */
+/**
+ * "Sobre o Dr. Fernando", em primeira pessoa: dois parágrafos, só o lado profissional.
+ * Resumo do texto original do site (as frases são dele; a parte pessoal ficou de fora).
+ */
 export const about = [
-  'Como médico neurologista, minha prática se baseia em uma avaliação aprofundada e completa, compreendendo que o ser humano é um todo e que a saúde vai além do sistema nervoso, integrando essa visão em cada cuidado. Sou o Dr. Fernando Topanotti Tarabay, e minha trajetória profissional é pautada pela contínua busca por aprimoramento e pela oferta de um atendimento de excelência. Possuo pós-graduações em Neurologia Vascular, Ultrassom em Neurologia e Dor, áreas que me permitem oferecer uma abordagem completa e atualizada.',
+  'Como médico neurologista, minha prática se baseia em uma avaliação aprofundada e completa, compreendendo que a saúde vai além do sistema nervoso. Possuo pós-graduações em Neurologia Vascular, Ultrassom em Neurologia e Dor, áreas que me permitem oferecer uma abordagem atualizada e baseada nas mais recentes evidências científicas.',
   'Na minha clínica, a Aura Neurologia, em Criciúma/SC, e no Hospital São José, dedico-me a oferecer um cuidado neurológico de excelência para pacientes acima de 12 anos. Acredito que a medicina vai além do diagnóstico; ela é sobre ouvir, compreender e guiar cada pessoa em sua jornada de saúde com responsabilidade e empatia.',
-  'A minha paixão por cuidar da vida e da saúde, que me move na neurologia, é igualmente presente no meu lar. Compartilho essa jornada com minha esposa Vanessa, médica cardiologista, e nossos filhos Miguel e Luísa. Eles são a inspiração diária para buscar um equilíbrio e uma vida plena, e o cuidado com a saúde e a prevenção são valores profundamente enraizados em nosso dia a dia. É com essa mesma paixão por um futuro mais saudável que me dedico a cada paciente, oferecendo um cuidado humano, responsável e personalizado, visando sempre a melhoria da qualidade de vida e a prevenção de doenças, com a atenção e a empatia que cada história merece.',
 ] as const;
